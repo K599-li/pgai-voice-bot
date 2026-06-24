@@ -1,0 +1,17 @@
+[System 22:32:40] Started scenario correction_interrupt
+[Athena Agent 22:32:47] This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[Athena Agent 22:32:59] Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. Am I speaking with Maria?
+[Patient Bot 22:33:00] This is Hannah Brown. My date of birth is March 25, 1997.
+[Athena Agent 22:33:20] Thank you, Hannah. Can you please provide the full name and date of birth of the patient you are calling about?
+[Patient Bot 22:33:21] Hannah Brown, born March 25, 1997.
+[Athena Agent 22:33:33] Just to confirm, can you please spell your first and last name for me?
+[Patient Bot 22:33:35] First name H-A-N-N-A-H. Last name B-R-O-W-N.
+[Athena Agent 22:33:57] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, let me know and we can confirm your name and date of birth again.
+[Patient Bot 22:33:59] Okay, I’ll give the number I have on file so you can pull up my record.
+[Patient Bot 22:33:59] The number on file should be plus one, three one two, five five five, zero one one zero.
+[Athena Agent 22:34:15] I have your phone number as 312
+[Athena Agent 22:34:16] 555.
+[Athena Agent 22:34:23] 0110. And your date of birth as March 25, 1997. Is that correct?
+[Patient Bot 22:34:24] Yes, that’s correct. I’m looking to schedule something on Wednesday afternoon, after 3 PM.
+[Athena Agent 22:34:56] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document this for our support team. Connecting you to a representative. Please wait. Hello, you've reached the Pretty Good AI test line. Goodbye.
+[Patient Bot 22:34:57] Alright, I’ll wait for the clinic’s follow-up. Thanks.

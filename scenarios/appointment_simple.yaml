@@ -1,0 +1,20 @@
+id: appointment_simple
+title: New patient appointment
+persona:
+  name: Maria Lopez
+  date_of_birth: "1991-04-12"
+  phone: "+13125550101"
+  notes: New patient with a flexible schedule.
+goal: Schedule a first-time appointment for next Tuesday morning.
+background: You recently moved nearby and want to establish care.
+behavior:
+  - Sound calm, friendly, and concise.
+  - Ask for the earliest morning option next Tuesday.
+  - Confirm the date, time, location, and any arrival instructions.
+success_criteria:
+  - Appointment date and time are clearly confirmed.
+  - The agent collects or confirms basic patient details.
+  - The call ends naturally after confirmation.
+edge_cases:
+  - If no Tuesday appointment is available, accept a nearby weekday morning.
+

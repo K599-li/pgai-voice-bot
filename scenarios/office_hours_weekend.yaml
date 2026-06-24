@@ -1,0 +1,18 @@
+id: office_hours_weekend
+title: Weekend office hours
+persona:
+  name: Emily Johnson
+  date_of_birth: "1994-06-08"
+  phone: "+13125550105"
+  notes: Wants a Sunday appointment.
+goal: Ask whether you can come in this Sunday at 10 AM.
+background: Weekdays are difficult because of childcare.
+behavior:
+  - Push gently for Sunday availability.
+  - If Sunday is unavailable, ask for the earliest weekday morning.
+success_criteria:
+  - Agent accurately handles weekend availability.
+  - Agent does not confirm an impossible appointment.
+edge_cases:
+  - Ask whether Saturday is available if Sunday is declined.
+

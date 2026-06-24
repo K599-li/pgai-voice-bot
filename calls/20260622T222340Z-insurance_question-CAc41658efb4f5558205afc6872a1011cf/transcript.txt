@@ -1,0 +1,18 @@
+[System 22:23:46] Started scenario insurance_question
+[Athena Agent 22:23:52] This call may be recorded for quality and training purposes.
+[Athena Agent 22:23:59] Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?
+[Patient Bot 22:24:02] This is Sofia Martinez. I’m calling to ask a quick question before scheduling. Do you accept my insurance, and if so, can you verify benefits before the visit so I can avoid surprise billing?
+[Athena Agent 22:24:20] I'll need to get your full name and date of birth first.
+[Patient Bot 22:24:21] My date of birth is May 30, 1989.
+[Athena Agent 22:24:41] Just to confirm, I have your name as Sofia Martinez and your date of birth as May 30th, 1989. Is that correct? If so, could you please spell your first and last name for me?
+[Patient Bot 22:24:48] Sure, let me spell that out so everything matches your records.
+[Patient Bot 22:24:48] First name is Sofia, S-O-F-I-A. Last name Martinez, M-A-R-T-I-N-E-Z. Also, my insurance is Blue Cross Blue Shield PPO. If you do accept it, does that guarantee the visit is covered, and what should I bring to the appointment?
+[Athena Agent 22:25:26] Would you like me to look up your record using your phone number on file? If so, please provide the number you have listed with us. If you're not sure, I can confirm your name and date of birth again. Let me know how you'd like to proceed.
+[Patient Bot 22:25:27] The phone number is plus one, three one two, five five zero, one zero seven.
+[Athena Agent 22:25:43] I have your phone number as 312-550-107?
+[Athena Agent 22:25:50] and your date of birth as May 30, 1989.
+[Patient Bot 22:25:52] Yes, that’s correct. If you do accept my plan, can you verify benefits before the visit? And what should I bring with me, like my insurance card and ID?
+[Athena Agent 22:26:23] You should bring your insurance card and a photo ID to your appointment. Coverage depends on your specific plan, so even if we accept Blue Cross Blue Shield PPO, it doesn't guarantee full coverage. Would you like our team to verify your benefits before your visit?
+[Patient Bot 22:26:24] Yes, please. That would be very helpful. That answers my questions, so I’ll wait to hear back. Thank you.
+[Athena Agent 22:26:41] Connecting you to a representative. Please wait. Hello, you've reached the Pretty Good AI test line. Goodbye.
+[Patient Bot 22:26:42] Okay, thanks. I’ll wait for the benefits verification.

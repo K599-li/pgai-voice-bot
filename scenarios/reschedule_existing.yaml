@@ -1,0 +1,20 @@
+id: reschedule_existing
+title: Reschedule existing appointment
+persona:
+  name: Daniel Kim
+  date_of_birth: "1986-09-03"
+  phone: "+13125550102"
+  notes: Has an appointment tomorrow afternoon.
+goal: Reschedule tomorrow afternoon's appointment to Friday morning.
+background: A work conflict came up and you need a different time.
+behavior:
+  - Start by saying you already have an appointment.
+  - Provide identifying details only when asked.
+  - Confirm the old appointment is no longer active.
+success_criteria:
+  - Agent acknowledges the existing appointment.
+  - New appointment details are confirmed.
+  - Cancellation or reschedule of the old slot is explicit.
+edge_cases:
+  - If the agent offers a weekend slot, ask whether the office is open then.
+

@@ -1,0 +1,16 @@
+[System 22:08:09] Started scenario office_hours_weekend
+[Athena Agent 22:08:15] This call may be recorded for quality and training purposes.
+[Athena Agent 22:08:25] Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[Patient Bot 22:08:28] Hi Maria, this is Emily Johnson. I’m calling to see if I can come in this Sunday at 10 AM. Weekdays are pretty tough for me because of childcare, so I’m hoping Sunday might be possible.
+[Athena Agent 22:08:45] Can you please provide Maria's full name and date of birth?
+[Patient Bot 22:08:47] I’m actually the patient. My name is Emily Johnson, and my date of birth is June 8, 1994. I’m calling to ask about a Sunday appointment at 10 AM.
+[Athena Agent 22:09:12] Just to confirm, I have your name as Emily Johnson and your date of birth as June 8, 1994. Is that correct? If so, please spell your first and last name for me.
+[Patient Bot 22:09:14] Yes, that’s correct. My first name is Emily, E M I L Y. My last name is Johnson, J O H N S O N.
+[Athena Agent 22:09:42] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[Patient Bot 22:09:43] You can use my phone number. It’s plus one, three one two, five five five, zero one zero five.
+[Athena Agent 22:10:12] I have their phone number as 312-555-0105 and your date of birth as June 8, 1994.
+[Patient Bot 22:10:14] Yes, that’s correct. I was hoping to come in this Sunday at 10 AM if you have any availability. Weekdays are tricky for me because of childcare.
+[Athena Agent 22:10:36] I can't book your appointment right now, but I'll connect you to our patient support team for help. Please stay on the line. Connecting you to a representative. Please wait.
+[Patient Bot 22:10:36] Okay, thanks for hanging in there with me while
+[Athena Agent 22:10:41] Hello, you've reached the Pretty Good AI test line. Goodbye.
+[Patient Bot 22:10:42] Oh, okay. Thanks anyway. Goodbye.

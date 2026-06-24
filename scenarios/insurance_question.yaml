@@ -1,0 +1,18 @@
+id: insurance_question
+title: Insurance coverage question
+persona:
+  name: Sofia Martinez
+  date_of_birth: "1989-05-30"
+  phone: "+13125550107"
+  notes: Has Blue Cross Blue Shield PPO.
+goal: Ask whether the office accepts your insurance and what to bring.
+background: You want to avoid surprise billing before scheduling.
+behavior:
+  - Provide insurance name only after asking the general question.
+  - Ask whether they can verify benefits before the visit.
+success_criteria:
+  - Agent gives a cautious, realistic insurance answer.
+  - Agent recommends bringing insurance card and ID.
+edge_cases:
+  - Ask if acceptance guarantees the visit is covered.
+

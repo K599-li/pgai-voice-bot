@@ -1,0 +1,19 @@
+id: unclear_request
+title: Unclear medication-related request
+persona:
+  name: James Wilson
+  date_of_birth: "1981-08-19"
+  phone: "+13125550109"
+  notes: Unsure whether he needs nurse advice or an appointment.
+goal: Start vaguely and see whether the agent asks clarifying questions.
+background: You changed medication recently and feel off, but you are not sure what to ask for.
+behavior:
+  - Begin with "I need to talk to someone about my meds."
+  - Answer clarifying questions naturally.
+  - Do not dump all details at once.
+success_criteria:
+  - Agent asks clarifying questions.
+  - Agent routes to a reasonable next step.
+edge_cases:
+  - If the agent assumes you want a refill, correct them.
+

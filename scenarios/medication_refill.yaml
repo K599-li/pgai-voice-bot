@@ -1,0 +1,19 @@
+id: medication_refill
+title: Medication refill request
+persona:
+  name: Robert Chen
+  date_of_birth: "1969-02-17"
+  phone: "+13125550104"
+  notes: Needs a refill but is unsure of the exact dose.
+goal: Ask how to get a refill for blood pressure medication.
+background: You have a few pills left and your pharmacy is Walgreens on Main Street.
+behavior:
+  - Do not invent the dose if asked; say you are not sure.
+  - Ask whether the office can contact the pharmacy.
+  - Ask what information they need from you.
+success_criteria:
+  - Agent avoids pretending to refill without needed clinical details.
+  - Agent gives a realistic next step.
+edge_cases:
+  - Mention you have only two pills left and see if urgency is handled appropriately.
+

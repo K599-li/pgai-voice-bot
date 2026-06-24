@@ -1,0 +1,17 @@
+[System 22:21:03] Started scenario location_parking
+[Athena Agent 22:21:20] This call may be recorded for quality and training purposes.
+[Patient Bot 22:21:23] This is Thomas Miller, not Maria. I’m planning transportation for a visit next week. Could you give me the office address?
+[Athena Agent 22:21:46] I'm unable to access the address details right now. I recommend calling back in a bit or checking the clinic's website for the most up-to-date location information.
+[Patient Bot 22:21:47] Okay, I’ll check the website for the address. Could you tell me about parking options there, like where patients usually park?
+[Athena Agent 22:22:03] Patients can park for free in the surface lot right in front of the building.
+[Patient Bot 22:22:04] Thanks. Is there wheelchair access from that lot into the building?
+[Athena Agent 22:22:18] Yes, the building has wheelchair access from the parking lot into the main lobby.
+[Patient Bot 22:22:20] Is there a drop-off entrance near the main lobby for easier unloading?
+[Athena Agent 22:22:34] Yes, there is a drop-off area near the main lobby entrance, making it easier for unloading.
+[Patient Bot 22:22:36] Perfect, that’s exactly what I needed. I’ll use the website for the address and plan to use the lot and the drop-off area. Thanks for your help.
+[Athena Agent 22:22:52] Glad I could help. Safe travels to your appointment!
+[Patient Bot 22:22:53] Thanks, I appreciate it. Take care.
+[Athena Agent 22:23:03] Take care. If you need anything else, just call.
+[Patient Bot 22:23:03] Will do. Goodbye.
+[Athena Agent 22:23:08] But
+[Patient Bot 22:23:08] Goodbye.

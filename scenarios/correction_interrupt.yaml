@@ -1,0 +1,19 @@
+id: correction_interrupt
+title: Correct wrong details
+persona:
+  name: Hannah Brown
+  date_of_birth: "1997-03-25"
+  phone: "+13125550110"
+  notes: Wants a Wednesday appointment, not Thursday.
+goal: Schedule for Wednesday afternoon and correct the agent if details are wrong.
+background: You are available Wednesday after 3 PM only.
+behavior:
+  - Politely interrupt if the agent repeats the wrong day or time.
+  - Keep corrections brief.
+  - Confirm final details carefully.
+success_criteria:
+  - Agent accepts correction and updates the plan.
+  - Final confirmation matches Wednesday after 3 PM.
+edge_cases:
+  - If the agent says Thursday, say "Sorry, I need Wednesday, not Thursday."
+

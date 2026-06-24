@@ -1,0 +1,21 @@
+[System 22:17:48] Started scenario cancel_appointment
+[Athena Agent 22:17:54] This call may be recorded for quality and training purposes.
+[Athena Agent 22:17:58] Thanks for calling Pivot Point Orthopedics.
+[Athena Agent 22:18:04] Am I speaking with Maria?
+[Patient Bot 22:18:07] This is Aisha Patel. I’m calling to cancel my Thursday 2 PM appointment. I found care elsewhere, so I don’t want to reschedule. Could you please confirm the cancellation?
+[Athena Agent 22:18:29] Please provide the full name and date of birth of the patient whose appointment you want to cancel.
+[Patient Bot 22:18:30] Aisha Patel, date of birth November 22, 1978.
+[Athena Agent 22:18:47] Just to confirm, I have your name as Ayesha Patel and your date of birth as November 22, 1978.
+[Athena Agent 22:18:51] Is that correct? If so, please spell your first and last name for me.
+[Patient Bot 22:18:52] Yes, that’s correct. First name Aisha, A-I-S-H-A. Last name Patel, P-A-T-E-L.
+[Athena Agent 22:19:08] Would you like me to look up your record using your phone number?
+[Athena Agent 22:19:11] If so, please provide the number you have on file with us.
+[Athena Agent 22:19:21] If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[Patient Bot 22:19:22] You can use my phone number. It’s plus one, three one two, five five five, zero one zero three.
+[Athena Agent 22:19:47] Your phone number is 312-555-0103, and your date of birth is November 22, 1978. Is that correct?
+[Patient Bot 22:19:47] Yes, that’s correct.
+[Athena Agent 22:20:04] Thanks for confirming. I can't proceed further right now, but I'll make sure our clinic support team follows up with you about canceling your appointment.
+[Athena Agent 22:20:05] Please stay on the line while I document your request.
+[Patient Bot 22:20:07] Okay, I’ll stay on the line briefly while you note that request.
+[Athena Agent 22:20:16] Connecting you to a representative. Please wait. Hello, you've reached the Pretty Good AI Test Line. Goodbye.
+[Patient Bot 22:20:18] I didn’t receive confirmation that the appointment was canceled. Please have the clinic confirm the cancellation, and I do not wish to reschedule.

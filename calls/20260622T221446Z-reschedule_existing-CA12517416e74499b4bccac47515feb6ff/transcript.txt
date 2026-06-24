@@ -1,0 +1,15 @@
+[System 22:14:53] Started scenario reschedule_existing
+[Athena Agent 22:15:09] This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI? Am I speaking with Maria?
+[Patient Bot 22:15:11] I already have an appointment scheduled, and I’m not Maria. I’m calling to reschedule it.
+[Athena Agent 22:15:28] Please provide the full name and date of birth of the patient whose appointment you'd like to reschedule.
+[Patient Bot 22:15:31] Okay, let me give you the details you need to pull up the right chart.
+[Patient Bot 22:15:31] Daniel Kim, date of birth September 3, 1986.
+[Athena Agent 22:15:47] Just to confirm, can you please spell your first and last name for me?
+[Patient Bot 22:15:48] First name Daniel, D A N I E L. Last name Kim, K I M.
+[Athena Agent 22:16:05] Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us.
+[Athena Agent 22:16:15] If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[Patient Bot 22:16:17] You can use my phone number. It’s plus one, three one two, five five five, zero one zero two.
+[Athena Agent 22:16:39] I have your phone number as 312-555-0102 and your date of birth as September 3, 1986.
+[Patient Bot 22:16:40] Yes, that’s correct.
+[Athena Agent 22:16:58] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please stay on the line while I document your request for a callback.
+[Patient Bot 22:16:59] Okay, please note that I already have an appointment tomorrow afternoon and I need to move it to Friday morning because of a work conflict.

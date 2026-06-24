@@ -1,0 +1,17 @@
+[System 22:29:25] Started scenario unclear_request
+[Athena Agent 22:29:42] This call may be recorded for quality and training purposes.
+[Patient Bot 22:29:44] I need to talk to someone about my meds. And no, this is James Wilson.
+[Athena Agent 22:29:57] Please provide the full name and date of birth of the patient you're calling about.
+[Patient Bot 22:29:58] James Wilson, date of birth August 19, 1981.
+[Athena Agent 22:30:23] Just to confirm, I have your name as James Wilson and your date of birth as August 19th, 1981. Is that correct? If so, please spell your first and last name for me.
+[Patient Bot 22:30:24] Yes, that’s correct. First name James, J-A-M-E-S. Last name Wilson, W-I-L-S-O-N.
+[Athena Agent 22:30:52] I have your phone number as 510-288-8530 and your date of birth as August 19, 1981. Is that correct?
+[Patient Bot 22:30:55] I’m not hearing that number quite right. Let me clear that up for you.
+[Patient Bot 22:30:55] That phone number isn’t correct. My phone number is plus one, three one two, five five five, zero one zero nine.
+[Athena Agent 22:31:22] I have your phone number as 312-555-0199, is that correct?
+[Patient Bot 22:31:24] Yes, that’s correct. I recently had a medication change and I’ve been feeling a bit off. I’m not sure if I should speak with a nurse for advice or schedule an appointment.
+[Athena Agent 22:31:52] I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request for follow-up. Connecting you to a representative.
+[Athena Agent 22:31:53] Please wait.
+[Patient Bot 22:31:53] Okay,
+[Athena Agent 22:31:58] Hello, you've reached the Pretty Good AI test line. Goodbye.
+[Patient Bot 22:31:58] Alright, thanks.

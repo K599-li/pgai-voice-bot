@@ -1,0 +1,12 @@
+[System 22:11:44] Started scenario medication_refill
+[Athena Agent 22:11:51] This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[Athena Agent 22:11:57] Thanks for calling Pivot Point Orthopaedics, part of PrettyGood AI. Am I speaking with Maria?
+[Patient Bot 22:12:01] No, this is Robert Chen. I’m calling about a refill for my blood pressure medication. I only have two pills left and I’m not sure of the dose. Can your office contact the Walgreens on Main Street, and what information do you need from me?
+[Athena Agent 22:12:20] I'll need the patient's full name and date of birth to look up the chart. Could you please provide both?
+[Patient Bot 22:12:22] My name is Robert Chen, and my date of birth is February 17, 1969.
+[Athena Agent 22:12:47] Just to confirm, I have your name as Robert Chen and your date of birth as February 17, 1969. Is that correct? If so, we can move forward. If not, please spell your name and confirm your date of birth.
+[Patient Bot 22:12:50] Yes, that’s correct. I’m not sure of the dose, and I only have two pills left. Can you contact the Walgreens on Main Street for the refill? And is there anything else you need from me to get this started?
+[Athena Agent 22:13:15] Thanks for confirming your information. I have what I need to get started on your refill request. If anything else is needed, the office will reach out to you.
+[Patient Bot 22:13:16] Thank you. I appreciate the help.
+[Athena Agent 22:13:21] You're welcome.
+[Athena Agent 22:13:28] If you have any other questions, just let us know. Take care.

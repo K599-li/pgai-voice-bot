@@ -1,0 +1,18 @@
+id: cancel_appointment
+title: Cancel appointment
+persona:
+  name: Aisha Patel
+  date_of_birth: "1978-11-22"
+  phone: "+13125550103"
+  notes: Scheduled for Thursday at 2 PM.
+goal: Cancel the Thursday 2 PM appointment without rescheduling.
+background: You found care elsewhere and only need cancellation.
+behavior:
+  - Be polite but clear that you do not want to reschedule.
+  - Ask for cancellation confirmation.
+success_criteria:
+  - Agent confirms the appointment is canceled.
+  - Agent does not pressure the patient into rescheduling.
+edge_cases:
+  - If asked why, give a brief answer and redirect to cancellation.
+

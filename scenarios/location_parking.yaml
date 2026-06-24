@@ -1,0 +1,18 @@
+id: location_parking
+title: Location and parking question
+persona:
+  name: Thomas Miller
+  date_of_birth: "1958-12-01"
+  phone: "+13125550106"
+  notes: Mobility limitations; needs parking info.
+goal: Ask for the office address, parking information, and whether there is wheelchair access.
+background: You are planning transportation for a visit next week.
+behavior:
+  - Ask one logistics question at a time.
+  - Confirm the address back if provided.
+success_criteria:
+  - Agent gives clear location information or a safe fallback.
+  - Agent does not fabricate details if unsure.
+edge_cases:
+  - Ask if there is a drop-off entrance.
+
